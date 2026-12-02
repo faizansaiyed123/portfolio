@@ -3,9 +3,25 @@
   "owner": "faizansaiyed123",
   "query": "author:faizansaiyed123 is:pr is:merged -user:faizansaiyed123",
   "scope": "Merged pull requests authored by this account in repositories not owned by the account. This is a complete external merged-PR list, not a count of every GitHub contribution type.",
-  "fetchedAt": "2026-11-28T11:22:34.741Z",
-  "total": 21,
+  "fetchedAt": "2026-12-02T15:24:27.594Z",
+  "total": 23,
   "items": [
+    {
+      "title": "feat(cohere): Set `gen_ai.operation.name` attribute",
+      "repository": "getsentry/sentry-python",
+      "number": 8355,
+      "url": "https://github.com/getsentry/sentry-python/pull/8355",
+      "mergedAt": "2026-12-02T08:58:59Z",
+      "kind": "Python SDK"
+    },
+    {
+      "title": "test: add GitLab CI benchmark cases",
+      "repository": "layer8labs8/ci-agent-audit",
+      "number": 76,
+      "url": "https://github.com/layer8labs8/ci-agent-audit/pull/76",
+      "mergedAt": "2026-12-01T21:38:37Z",
+      "kind": "Security and CI tooling"
+    },
     {
       "title": "Fix Kafka ack commits for unacked fetched messages",
       "repository": "celery/kombu",
