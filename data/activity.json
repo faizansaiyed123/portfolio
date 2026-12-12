@@ -3,9 +3,17 @@
   "owner": "faizansaiyed123",
   "query": "author:faizansaiyed123 is:pr is:merged -user:faizansaiyed123",
   "scope": "Merged pull requests authored by this account in repositories not owned by the account. This is a complete external merged-PR list, not a count of every GitHub contribution type.",
-  "fetchedAt": "2026-12-02T15:24:27.594Z",
-  "total": 23,
+  "fetchedAt": "2026-12-12T02:39:16Z",
+  "total": 24,
   "items": [
+    {
+      "title": "fix(api): support module sort order updates",
+      "repository": "makeplane/plane",
+      "number": 9958,
+      "url": "https://github.com/makeplane/plane/pull/9958",
+      "mergedAt": "2026-12-11T12:04:08Z",
+      "kind": "Open-source contribution"
+    },
     {
       "title": "feat(cohere): Set `gen_ai.operation.name` attribute",
       "repository": "getsentry/sentry-python",
